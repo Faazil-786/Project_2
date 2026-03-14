@@ -1,0 +1,200 @@
+C Questions:
+1. What is the difference between for and while?
+2. What is the difference between do while and while?
+3. What is goto, where it will be used?
+4. Write a program to print hello with out semicolon in program?
+5. which is more efficient if else or switch, why?
+6. What is structure?
+7. Difference between sructures and arrays?
+8. Difference between character array and string?
+9. Difference between structure and unions?
+10. What is enum, can you access enum using pointer?
+11. What is structure padding, why structure padding is required?
+12. What are the advantages and disadvantages of structure padding?
+13. How can we avoid padding?
+14. What is bit field, why bitfields will be used?
+15. Where bit fields will be used in real time applications?
+16. Pass a structure to a function?
+17. Pass structure address to a function?
+18. Pass structure variable to a function?
+19. What is function and its types?
+20. What is typedef?
+21. What do you mean by storage class, what are the different types of sorage classess, explain them?
+22. What is the difference between auto and register?
+23. What is the difference between auto and static?
+22. What is the difference between static and extern?
+23. Both initialized static and extern variables gets stored in initialzed data segment, how a compiler 
+differentiates the variable is static or extern?
+24. What is the difference between static and extern functions?
+25. What is qualifier and what are the different types of qualifiers?
+26. What is constant?
+27. Is it possible to change the value pointed to constant?
+28. What is volatile, where it will be used?
+29. What is const volatile, where it will be used?
+30. What is the difference between volatile and const volatile?
+31. Can we use storage classes inside structure, if not why?
+32. Can we use qualifiers inside structure, if yes why?
+33. What is pointer, what is the use of pointers?
+34. What is constant pointer to an integer, pointer to a constant integer. Write the declaration and explain?
+35. What is the difference between const int *p and int const *p, explain?
+36. What is void pointer, NULL pointer, Wild pointer. Explain with examples?
+37. What is the difference between NULL pointer and void pointer?
+38. Give an example for NULL pointer and void pointer where they will be used?
+39. Write a  program to find the machine is little endian or big endian?
+40. What is array of pointers and pointer to an array, give examples?
+41. Difference between arrays and pointers?
+42. What is call by value and call by reference?
+43. What is function pointer and where function pointers will be used?
+44. What are the advantages of function pointers?
+45. Difference between normal pointer and function pointer?
+46. Real time examples for structure, union and enum?
+47. Is it possible to return more than a value in functions?
+48. What are the different compilation stages present in C, explain them?
+49. Why cant we load .obj in to microcontroller?
+50. What is the use of .exe  file?
+51. Why we will use .exe for debugging, why dont we use .hex file for debugging?
+52. What is preprocessor, what are the different preprocessing directives present in C?
+53. How can you create own library in C?
+54. What is the difference between macro and inline functions?
+55. What is the difference between normal function and inline functions?
+56. What is the difference between typedef and macro?
+57. What is recursion?
+58. What are the advantages and disadvantages of recursion?
+59. What is static and dynamic memory allocation?
+60. Difference between malloc and calloc?
+61. How can we deallocate memory with out free?
+62. Can we apply free on NULL pointer?
+63. What malloc on success returns and failure returns?
+64. Why data structures will not be used in memory constarint applications?
+65. What is dangling pointer and how can we avoid dangling pointer?
+66. What is memory leak and how can we avoid memory leak?
+67. Difference between declatationa and definition?
+68. Find the sizeof integer with out sizeof operator?
+69. Find the sizeof structure with out sizeof operator?
+70. Pass structure to a function and change structure variable values?
+71. Find the size of structure 2nd element in structure with out sizeof operator?
+72. write call by reference using function pointer?
+73. Write a program for array of structure elements?
+74. Write a program to convert float to binary?
+75. Access the enum using pointer?
+76. Write a program for bitmasking?
+
+Microcontrollers:
+1. What is the difference between microcontrollers and microprocessors?
+2. What are the applications of microcontrollers and microprocessors?
+3. How can you design a software for washing machine?
+4. Difference between CISC and RISC architectures?
+5. Difference between Harward and Von-neumen architectures?
+6. What is address bus and data bus?
+7. What is memory mapped io and io mapped io?
+8. What are the different types of resets in software?
+9. What is interrupts, types of interrupts, explain them?
+10. How a microcontrollers knows that it got an interrupt?
+11. What happens when an interrupt occurs?
+12. How a microcontrollers knows that it got an interrupt?
+13. What is interrupt latency and what is the reason for interrupt latency?
+14. What is context switching?
+15. What is FIQ and IRQ?
+16. What is difference between signal and message?
+17. What is bit rate and baud rate?
+18. What is synchronous and asynchonous communication?
+19. What is masking?
+20. What do you mean by nested interrupts?
+
+Operating Syatems:
+1. What is operating system?
+2. What are the different types of operating system?
+3. What is shell?
+4. What is Kernel?
+5. What is Thread, task and process?
+6. Difference between thread and process?
+7. Difference between RTOS and Normal OS?
+8. How will you create thread, process and task?
+9. What are the different process states in OS?
+10. What is scheduling, what are the different scheduling mechanisms present in OS. Explain them?
+11. What is startvationa nd aging?
+12. What is priority inversion and priority inheritance?
+13. What is fragmentation and types of fragmentation?
+14. What is paging?
+15. What is swapping?
+16. What is interprocess communication, types of interprocess communication?
+17. Difference between named and unnamed pipes?
+18. What is message queues and what is the use of message queues?
+19. Difference between message queues and pipes?
+20. What is shared memory and explain?
+21. What is deadlock, what is the solution for deadlock?
+22. What is semaphore?
+23. Difference between semaphore and mutex?
+24. Difference between TCP/IP and UDP?
+25. What is socket communication, explain how it works?
+26. Which IPC mechanism will be used to communicate two different PC's?
+27. Write a code to create multi threading and mutex?
+28. What is IOCTLs?
+29. What is signal?
+30. Linux commands?
+
+Networking:
+1. What is topology, types of topologies?
+2. What is protocol?
+3. Explain ISO/OSI model?
+4. What is the diffrence between RS-232, RS-422 and RS-485?
+5. What is the difference between SPI and I2C?
+6. What is the difference between CAN and I2C?
+7. What is arbitration?
+8. What are the features of CAN?
+9. What are the types of errors in CAN?
+10. What is fault confinement and types of errors in fault confinement?
+11. How can is able to distingush the failure is permanent or temporary?
+12. Explain CAN standard frame, remote frame, overload frame, error frame and interframe?
+13. When overload and error frame occurs?
+14. What is CAN frequency?
+15. What is the voltage levels in CAN, I2C, SPI, RS232,RS422 and RS485?
+16. Is it possible to transfer more than 8 bytes in CAN?
+17. Explain all errors in CAN?
+18. How to avoid stuff error in CAN?
+19. Why CAN has 7 stop bits?
+20. How to avoid bitstuffing in CAN, what happens if bitstuffing occurs?
+21. How to avoid bit stuffing?
+
+Embedded C?
+1. Write a program to blink the led?
+2. Write a code to implement LCD display and explain the comnnections?
+3. Write a program to implement motor driver?
+4. Explain uart frame format?
+5. Why the start bit will be always 0 in uart?
+6. Why there is 2 stop bits in uart?
+7. Can you write a code to implement uart polling and interrupt?
+8. can you write a code to implement timer?
+9. can you write a code to implement external interrupt?
+10. can you write a code to implement I2c?
+11. Can you explain I2C frame format?
+12. What is arbitration?
+13. What happens if two masters in I2C start sending data at the same time?
+14. How to implement SPI using temperature sensor?
+15. Difference between I2C and SPI?
+16. Explain modes in SPI?
+17. Write a code to implement CAN?
+18. Why CAN has 7 stop bits?
+19. CAN standard and extended frame formats?
+20. Write CAN error frame and overload frame?
+21. When CAN error frame and overload frame occurs and what is the difference?
+22. what is bitstuffing and how to avoid bitstuffing?
+23. What is NRZ encoding?
+24. What is pullup and pull down resistor?
+25. What is cross compiler?
+26. Difference between timer and counter?
+27. What is bit rate and baud rate?
+28. What is interrupt latency, explain the reason for interrupt latency?
+29. Write a program to toggle led1 every 5 seconds?
+30. Write a program to toggle led2 every 6 seconds?
+31. Write a program  to read temperature sensor and update the value through uart every 1 second, create two tasks one task for reading temperature sensor and one for sending data to pc through uart?
+32. Which RTOS are you using?
+33. Can you explain about RTOS porting?
+34. what are the different rtos apis you are using, explain?
+35. How will you create rtos task, explain?
+
+
+
+
+
+
